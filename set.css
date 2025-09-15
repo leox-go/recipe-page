@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: hsl(30, 54%, 90%);
+}
+.container{
+    padding: 50px  ;
+    background-color: hsl(0, 0%, 100%);
+    width: 695px;
+    border-radius: 10px;
+}
+img{
+    width: 700px ;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    align-self: center;
+}
+h1{
+    padding-bottom: 10px;
+}
+p{
+    padding: 10px 10px 10px 10px;
+}
+h2{
+    color:  hsl(14, 45%, 36%);
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+.time{
+    background-color: hsl(330, 100%, 98%);
+    padding: 20px 20px 20px 20px ;
+    border-radius: 8px;
+}
+.fish{
+    color: hsl(332, 68%, 27%);
+}
+li{
+    padding-bottom: 10px;
+}
+.tub{
+    padding-bottom: 10px;
+   border-bottom: 1px solid hsl(32, 33%, 78%);
+}
+.rot{
+    border-bottom: 1px solid hsl(32, 33%, 78%);
+}
+.item{
+    color: hsl(14, 45%, 36%);
+}
+.one{
+    margin-left: 258px;
+}
+.two{
+    margin-left: 270px;
+}
+.three{
+    margin-left: 260px;
+}
+.four{
+    margin-left: 289px;
+}
+#cal{
+    border-bottom: 1px solid hsl(32, 33%, 78%);
+}
+#car{
+    border-bottom: 1px solid hsl(32, 33%, 78%);
+}
+#pro{
+    border-bottom: 1px solid hsl(32, 33%, 78%);
+}
